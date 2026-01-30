@@ -1,0 +1,183 @@
+/* ================= Minimalist Theme Colors ================= */
+:root {
+    --primary-color: #4a6f5d;      /* soft green for headings/logo */
+    --secondary-color: #d9cab3;    /* light beige for accents */
+    --background-color: #add8e6;   /* light blue background */
+    --section-bg-color: #f7f7f7;   /* slightly darker section bg */
+    --card-bg-color: #ffffff;       /* white cards */
+    --text-color: #2e2e2e;         /* dark gray text */
+    --footer-bg-color: #2e2e2e;    /* dark footer */
+    --footer-text-color: #ffffff;   /* footer text */
+}
+
+/* Minimalist theme CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.7;
+}
+
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    padding: 2px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+.hero {
+    background-color: #f2f6f4;
+    padding: 90px 20px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.section {
+    padding: 20px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: var(--primary-color);
+}
+
+.light-bg {
+    background-color: #f7f7f7;
+}
+
+.room-container,
+.rates-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* ================= ROOM & RATE CARDS WITH HOVER EFFECT ================= */
+.room-card,
+.rate-card {
+    background: var(--card-bg-color);
+    padding: 25px;
+    width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.room-card:hover,
+.rate-card:hover {
+    transform: translateY(-8px); /* moves card up slightly */
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15); /* stronger shadow */
+}
+
+.room-image {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 200px;
+    border-radius: 12px;
+    margin: 0 auto 15px;
+    object-fit: cover;
+}
+
+/* ================= AMENITIES CARDS WITH HOVER EFFECT ================= */
+.amenities-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.amenity-card {
+    background: var(--card-bg-color);
+    padding: 25px 15px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.06);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.amenity-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.amenity-card img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 15px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.amenity-card p {
+    font-size: 15px;
+    color: var(--text-color);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .amenities-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .amenities-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+footer {
+    background-color: var(--footer-bg-color);
+    color: var(--footer-text-color);
+    text-align: center;
+    padding: 18px;
+}
+
+/* ================= HERO IMAGE ================= */
+.hero-image {
+    width: 1000px;
+    height: 500px;
+    max-height: 450px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
